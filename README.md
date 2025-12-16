@@ -48,8 +48,8 @@ Currently, I am focusing on:
 
 ## 🤝 Let's Connect
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: (Add your LinkedIn profile link)
+- GitHub: https://github.com/candydeena
+- LinkedIn:(https://www.linkedin.com/in/deenadayalan-r-370359250/)
 
 ---
 
